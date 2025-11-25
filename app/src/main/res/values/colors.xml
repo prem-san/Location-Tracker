@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple">#491B6D</color>
+    <color name="ripple">#10000000</color>
+    <color name="liteGray">#454545</color>
+    <color name="darkBlack">#000000</color>
+    <color name="liteGray1">#DADCE0</color>
+    <color name="liteGray2">#EEEEEE</color>
+    <color name="liteGreen">#00c689</color>
+</resources>

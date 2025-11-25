@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <View
+        android:id="@+id/iconView"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/kt_logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/inter_bold"
+        android:text="@string/welcome_back"
+        android:textColor="@color/purple"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iconView" />
+
+    <TextView
+        android:id="@+id/txtLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="@string/login_to_continue"
+        android:textColor="@color/purple"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtWelcome" />
+
+    <TextView
+        android:id="@+id/txtEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="@string/email_address"
+        android:textColor="@color/purple"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtLogin" />
+
+    <EditText
+        android:id="@+id/emailEdt"
+        android:layout_width="0dp"
+        android:layout_height="46dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edt_text_bkn"
+        android:fontFamily="@font/poppins_medium"
+        android:hint="@string/enter_email"
+        android:paddingStart="30dp"
+        android:paddingEnd="20dp"
+        android:textColor="@color/darkBlack"
+        android:textColorHint="@color/liteGray"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtEmail" />
+
+    <ImageView
+        android:id="@+id/emailView"
+        android:layout_width="22dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginBottom="1dp"
+        android:contentDescription="@string/email_address"
+        android:rotation="-25"
+        android:src="@drawable/email_logo"
+        app:layout_constraintBottom_toBottomOf="@id/emailEdt"
+        app:layout_constraintStart_toStartOf="@id/emailEdt"
+        app:layout_constraintTop_toTopOf="@id/emailEdt" />
+
+    <TextView
+        android:id="@+id/txtPassWord"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="@string/password"
+        android:textColor="@color/purple"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/txtEmail"
+        app:layout_constraintTop_toBottomOf="@+id/emailEdt" />
+
+    <EditText
+        android:id="@+id/passwordEdt"
+        android:layout_width="0dp"
+        android:layout_height="46dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/edt_text_bkn"
+        android:fontFamily="@font/poppins_medium"
+        android:hint="@string/enter_password"
+        android:paddingStart="30dp"
+        android:paddingEnd="30dp"
+        android:textColor="@color/darkBlack"
+        android:textColorHint="@color/liteGray"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="@id/emailEdt"
+        app:layout_constraintStart_toStartOf="@+id/emailEdt"
+        app:layout_constraintTop_toBottomOf="@+id/txtPassWord" />
+
+    <ImageView
+        android:id="@+id/passView"
+        android:layout_width="22dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginBottom="1dp"
+        android:contentDescription="@string/password"
+        android:rotation="-25"
+        android:src="@drawable/pass_icon"
+        app:layout_constraintBottom_toBottomOf="@id/passwordEdt"
+        app:layout_constraintStart_toStartOf="@id/passwordEdt"
+        app:layout_constraintTop_toTopOf="@id/passwordEdt" />
+
+    <ImageView
+        android:id="@+id/passVisibilityView"
+        android:layout_width="22dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="1dp"
+        android:contentDescription="@string/password"
+        android:src="@drawable/baseline_visibility_24"
+        app:layout_constraintBottom_toBottomOf="@id/passwordEdt"
+        app:layout_constraintEnd_toEndOf="@id/passwordEdt"
+        app:layout_constraintTop_toTopOf="@id/passwordEdt" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/loginBtn"
+        android:layout_width="0dp"
+        android:layout_height="46dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/signup_btn"
+        android:fontFamily="@font/poppins_semi_bold"
+        android:text="@string/log_in"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/passwordEdt" />
+
+    <TextView
+        android:id="@+id/txtSignupAcc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="@string/already_have_an_account_login_up"
+        android:textColor="@color/darkBlack"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/loginBtn" />
+
+    <ProgressBar
+        android:visibility="gone"
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

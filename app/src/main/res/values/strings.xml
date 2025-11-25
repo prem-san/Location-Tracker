@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Location Tracker</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_to_continue">Login to continue</string>
+    <string name="signup_to_continue">Signup to continue</string>
+    <string name="choose_an_account">Choose an account</string>
+    <string name="to_continue_to_company">to continue to company</string>
+    <string name="account_logo">accountLogo</string>
+    <string name="use_another_account">Use another account</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="name">Name</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="enter_email">Enter Email</string>
+    <string name="password">Password</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_an_account_login_up">Already have an account? Login Up</string>
+    <string name="log_in">LOG IN</string>
+    <string name="a">P</string>
+    <string name="prem_kumar">Prem Kumar</string>
+    <string name="premk234_gmail_com">premk234@gmail.com</string>
+    <string name="address">Kalapatti, Coimbatore</string>
+    <string name="time">24-November-2025, 11: 45 PM</string>
+    <string name="google_map_api_key">AIzaSyCAVBv-6J9EtAWPvjwYLTNvTGh5gSRC4Wg</string>
+    <string name="cancel">cancel</string>
+    <string name="play_back_button">PlayBackButton</string>
+
+</resources>
